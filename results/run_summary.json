@@ -1,0 +1,67 @@
+{
+  "data_info": {
+    "train_rows": 50000,
+    "val_rows": 10000,
+    "kannada_test_rows": 10000,
+    "dig_mnist_rows": 10240,
+    "train_class_counts": {
+      "0": 5000,
+      "1": 5000,
+      "2": 5000,
+      "3": 5000,
+      "4": 5000,
+      "5": 5000,
+      "6": 5000,
+      "7": 5000,
+      "8": 5000,
+      "9": 5000
+    },
+    "test_class_counts": {
+      "0": 1000,
+      "1": 1000,
+      "2": 1000,
+      "3": 1000,
+      "4": 1000,
+      "5": 1000,
+      "6": 1000,
+      "7": 1000,
+      "8": 1000,
+      "9": 1000
+    },
+    "dig_class_counts": {
+      "0": 1024,
+      "1": 1024,
+      "2": 1024,
+      "3": 1024,
+      "4": 1024,
+      "5": 1024,
+      "6": 1024,
+      "7": 1024,
+      "8": 1024,
+      "9": 1024
+    }
+  },
+  "best_model": "Small_CNN",
+  "rl": {
+    "note": "Simulated 9x9 maze grid environment (not physical robot hardware).",
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "episodes": 600,
+    "q_learning": {
+      "mean_reward_last_100": 30.212,
+      "std_reward_last_100": 0.31,
+      "solve_rate_last_100": 1.0
+    },
+    "sarsa": {
+      "mean_reward_last_100": 29.578,
+      "std_reward_last_100": 1.151,
+      "solve_rate_last_100": 1.0
+    }
+  },
+  "total_runtime_seconds": 949.01
+}

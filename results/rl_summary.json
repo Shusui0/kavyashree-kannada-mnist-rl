@@ -1,0 +1,21 @@
+{
+  "note": "Simulated 9x9 maze grid environment (not physical robot hardware).",
+  "seeds": [
+    42,
+    101,
+    202,
+    303,
+    404
+  ],
+  "episodes": 600,
+  "q_learning": {
+    "mean_reward_last_100": 30.212,
+    "std_reward_last_100": 0.31,
+    "solve_rate_last_100": 1.0
+  },
+  "sarsa": {
+    "mean_reward_last_100": 29.578,
+    "std_reward_last_100": 1.151,
+    "solve_rate_last_100": 1.0
+  }
+}
