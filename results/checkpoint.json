@@ -1,0 +1,67 @@
+{
+  "completed": {
+    "KNN": {
+      "val_acc": 0.9862,
+      "elapsed_sec": 189.66,
+      "best_params": {
+        "n_neighbors": 5,
+        "metric": "euclidean"
+      },
+      "n_trials": 16
+    },
+    "Weighted_KNN": {
+      "val_acc": 0.9864,
+      "elapsed_sec": 190.02,
+      "best_params": {
+        "n_neighbors": 5,
+        "metric": "euclidean"
+      },
+      "n_trials": 16
+    },
+    "PCA_KNN": {
+      "val_acc": 0.9877,
+      "elapsed_sec": 29.55,
+      "best_params": {
+        "n_neighbors": 5,
+        "metric": "euclidean",
+        "k_pca": 75
+      },
+      "n_trials": 20
+    },
+    "ANN": {
+      "val_acc": 0.9899,
+      "elapsed_sec": 121.17,
+      "best_params": {
+        "h1": 512,
+        "h2": 128,
+        "dropout": 0.32742379368857166,
+        "lr": 0.0014748930237830954,
+        "wd": 6.522951179227606e-05
+      },
+      "n_trials": 25
+    },
+    "PCA_ANN": {
+      "val_acc": 0.99,
+      "elapsed_sec": 131.32,
+      "best_params": {
+        "k_pca": 100,
+        "h1": 256,
+        "h2": 256,
+        "dropout": 0.21878822392177993,
+        "lr": 0.0012659110878673254,
+        "wd": 2.14615220762873e-05
+      },
+      "n_trials": 25
+    },
+    "Small_CNN": {
+      "val_acc": 0.9955,
+      "elapsed_sec": 282.55,
+      "best_params": {
+        "lr": 0.0013153931779341286,
+        "wd": 0.0007118376378340281,
+        "batch_size": 128
+      },
+      "n_trials": 20
+    }
+  }
+}

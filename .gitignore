@@ -1,0 +1,14 @@
+# Byte-compiled Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Exceeds GitHub 100 MB file limit (150 MB each; retrainable via src/run.py)
+models/KNN.joblib
+models/Weighted_KNN.joblib
